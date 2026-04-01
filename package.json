@@ -1,0 +1,18 @@
+{
+  "name": "card-merge-batch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "card_projection を cards/poka_official_cards/items2 からフル再生成するバッチ",
+  "scripts": {
+    "merge": "node src/mergeCardProjection.js",
+    "migrate": "node src/runMigration.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "pg": "^8.14.0"
+  }
+}
