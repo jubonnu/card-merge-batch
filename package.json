@@ -6,7 +6,9 @@
   "description": "card_projection を cards/poka_official_cards/items2 からフル再生成するバッチ",
   "scripts": {
     "merge": "node src/mergeCardProjection.js",
-    "migrate": "node src/runMigration.js"
+    "migrate": "node src/runMigration.js",
+    "fill-type-rarity": "node src/scrapeHareryaTypeRarity.js",
+    "fill-type-rarity:skip-scrape": "node src/scrapeHareryaTypeRarity.js --skip-scrape"
   },
   "engines": {
     "node": ">=18"

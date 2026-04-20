@@ -42,7 +42,6 @@ async function main() {
 
   try {
     await client.query('BEGIN')
-    await client.query('TRUNCATE TABLE public.card_projection')
 
     const insertResult = languageFilter
       ? await client.query(insertSql, [languageFilter])

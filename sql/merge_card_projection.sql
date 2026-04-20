@@ -96,3 +96,6 @@ LEFT JOIN items_pick i
      = NULLIF(trim(both from c.card_number), '')
 WHERE TRUE
 __LANGUAGE_FILTER__
+  AND NOT EXISTS (
+    SELECT 1 FROM public.card_projection cp WHERE cp.id = c.id
+  )
